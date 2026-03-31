@@ -1,10 +1,10 @@
 # Math Tutor
 
-Small browser-based practice app for early math skills:
+Small browser-based practice app for early math skills with a built-in language switch for English and Estonian.
 
 - multiplication facts
-- decimal addition and multiplication
-- fraction simplification
+- decimal addition and subtraction
+- fraction simplification and basic fraction operations
 
 ## Run
 

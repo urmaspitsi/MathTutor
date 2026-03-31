@@ -36,6 +36,13 @@ body {
   padding: 2rem 0 1.5rem;
 }
 
+.hero-topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
 .eyebrow,
 .label,
 .hint {
@@ -68,6 +75,45 @@ h1 {
   color: var(--muted);
   line-height: 1.6;
   margin-top: 1rem;
+}
+
+.language-picker {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0.9rem;
+  min-width: 180px;
+  background: rgba(255, 252, 247, 0.7);
+  border: 1px solid rgba(113, 90, 58, 0.12);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.language-label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.language-options {
+  display: inline-flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.language-option {
+  padding: 0.7rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(31, 42, 33, 0.12);
+  background: var(--panel-strong);
+  color: var(--ink);
+}
+
+.language-option.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
 }
 
 .workspace {
@@ -258,6 +304,14 @@ button.secondary {
 }
 
 @media (max-width: 860px) {
+  .hero-topbar {
+    flex-direction: column;
+  }
+
+  .language-picker {
+    width: 100%;
+  }
+
   .workspace {
     grid-template-columns: 1fr;
   }

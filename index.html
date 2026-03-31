@@ -12,9 +12,19 @@
 <body>
   <main class="app-shell">
     <section class="hero">
-      <p class="eyebrow">Math Tutor</p>
-      <h1>Build confidence with short daily practice.</h1>
-      <p class="intro">
+      <div class="hero-topbar">
+        <div>
+          <p class="eyebrow" id="hero-eyebrow">Math Tutor</p>
+          <h1 id="hero-title">Build confidence with short daily practice.</h1>
+        </div>
+
+        <div class="language-picker" aria-label="Language picker">
+          <span class="language-label" id="language-picker-label">Language</span>
+          <div class="language-options" id="language-options" role="group" aria-labelledby="language-picker-label"></div>
+        </div>
+      </div>
+
+      <p class="intro" id="hero-intro">
         Start with multiplication, decimals, and fractions. Pick a skill, solve one question at a time,
         and track how many you get right in a row.
       </p>
@@ -22,10 +32,10 @@
 
     <section class="workspace">
       <aside class="topic-panel">
-        <h2>Practice Modes</h2>
+        <h2 id="practice-modes-title">Practice Modes</h2>
         <div class="topic-list" id="topic-list" role="tablist" aria-label="Math topics"></div>
         <div class="tips-card">
-          <h3>Learning Tip</h3>
+          <h3 id="learning-tip-title">Learning Tip</h3>
           <p id="topic-tip"></p>
         </div>
       </aside>
@@ -33,28 +43,28 @@
       <section class="practice-panel">
         <div class="status-bar">
           <div>
-            <p class="label">Current Skill</p>
+            <p class="label" id="current-skill-label">Current Skill</p>
             <p class="value" id="current-topic"></p>
           </div>
           <div>
-            <p class="label">Correct</p>
+            <p class="label" id="correct-label">Correct</p>
             <p class="value" id="correct-count">0</p>
           </div>
           <div>
-            <p class="label">Streak</p>
+            <p class="label" id="streak-label">Streak</p>
             <p class="value" id="streak-count">0</p>
           </div>
         </div>
 
         <div class="problem-card">
-          <p class="label">Question</p>
+          <p class="label" id="question-label">Question</p>
           <div class="question-text" id="question-text"></div>
           <p class="hint" id="question-hint"></p>
 
           <form id="answer-form" class="answer-form">
-            <label class="sr-only" for="answer-input">Your answer</label>
+            <label class="sr-only" for="answer-input" id="answer-input-label">Your answer</label>
             <input id="answer-input" name="answer" type="text" autocomplete="off" placeholder="Type your answer">
-            <button type="submit">Check Answer</button>
+            <button type="submit" id="check-answer-button">Check Answer</button>
           </form>
 
           <div class="feedback" id="feedback" aria-live="polite"></div>
