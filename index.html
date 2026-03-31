@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Tutor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <p class="eyebrow">Math Tutor</p>
+      <h1>Build confidence with short daily practice.</h1>
+      <p class="intro">
+        Start with multiplication, decimals, and fractions. Pick a skill, solve one question at a time,
+        and track how many you get right in a row.
+      </p>
+    </section>
+
+    <section class="workspace">
+      <aside class="topic-panel">
+        <h2>Practice Modes</h2>
+        <div class="topic-list" id="topic-list" role="tablist" aria-label="Math topics"></div>
+        <div class="tips-card">
+          <h3>Learning Tip</h3>
+          <p id="topic-tip"></p>
+        </div>
+      </aside>
+
+      <section class="practice-panel">
+        <div class="status-bar">
+          <div>
+            <p class="label">Current Skill</p>
+            <p class="value" id="current-topic"></p>
+          </div>
+          <div>
+            <p class="label">Correct</p>
+            <p class="value" id="correct-count">0</p>
+          </div>
+          <div>
+            <p class="label">Streak</p>
+            <p class="value" id="streak-count">0</p>
+          </div>
+        </div>
+
+        <div class="problem-card">
+          <p class="label">Question</p>
+          <div class="question-text" id="question-text"></div>
+          <p class="hint" id="question-hint"></p>
+
+          <form id="answer-form" class="answer-form">
+            <label class="sr-only" for="answer-input">Your answer</label>
+            <input id="answer-input" name="answer" type="text" autocomplete="off" placeholder="Type your answer">
+            <button type="submit">Check Answer</button>
+          </form>
+
+          <div class="feedback" id="feedback" aria-live="polite"></div>
+
+          <div class="actions">
+            <button type="button" class="secondary" id="skip-button">New Question</button>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
