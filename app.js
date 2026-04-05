@@ -5,7 +5,7 @@ const translations = {
     htmlLang: "en",
     pageTitle: "Math Tutor",
     heroEyebrow: "Math Tutor",
-    heroTitle: "Build confidence with short daily practice.",
+    heroTitle: "Let's practice arithmetics.",
     heroIntro:
       "Start with multiplication, decimals, and fractions. Pick a skill, solve one question at a time, and track how many you get right in a row.",
     languageLabel: "Language",
@@ -87,7 +87,7 @@ const translations = {
     htmlLang: "et",
     pageTitle: "Matemaatikaõpetaja",
     heroEyebrow: "Matemaatikaõpetaja",
-    heroTitle: "Kasvata enesekindlust lühikese igapäevase harjutamisega.",
+    heroTitle: "Harjutame arvutamist.",
     heroIntro:
       "Alusta korrutamise, kümnendmurdude ja harilike murdudega. Vali teema, lahenda üks ülesanne korraga ning jälgi, mitu õiget vastust saad järjest.",
     languageLabel: "Keel",
