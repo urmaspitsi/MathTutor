@@ -38,6 +38,11 @@
           <h3 id="learning-tip-title">Learning Tip</h3>
           <p id="topic-tip"></p>
         </div>
+        <div class="lesson-card" id="lesson-card" hidden>
+          <h3 id="lesson-title">Step By Step</h3>
+          <p id="lesson-example"></p>
+          <ol id="lesson-steps"></ol>
+        </div>
       </aside>
 
       <section class="practice-panel">
@@ -68,6 +73,14 @@
           </form>
 
           <div class="feedback" id="feedback" aria-live="polite"></div>
+
+          <div class="solution-card" id="solution-card" hidden>
+            <div class="solution-header">
+              <p class="label" id="solution-title">Step By Step Solution</p>
+              <button type="button" class="secondary" id="toggle-solution-button">Show Solution</button>
+            </div>
+            <ol id="solution-steps"></ol>
+          </div>
 
           <div class="actions">
             <button type="button" class="secondary" id="skip-button">New Question</button>

@@ -4,6 +4,7 @@ Small browser-based practice app for early math skills with a built-in language 
 
 - multiplication facts
 - decimal addition and subtraction
+- decimal multiplication
 - fraction simplification and basic fraction operations
 
 ## Run

@@ -183,9 +183,33 @@ h1 {
   background: rgba(130, 180, 147, 0.14);
 }
 
-.tips-card p {
+.tips-card p,
+.lesson-card p {
   margin-bottom: 0;
   line-height: 1.5;
+}
+
+.lesson-card {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  border-radius: 20px;
+  background: rgba(203, 95, 49, 0.08);
+}
+
+.lesson-card h3,
+.solution-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.lesson-card ol,
+.solution-card ol {
+  margin: 0.9rem 0 0;
+  padding-left: 1.2rem;
+  line-height: 1.6;
+  color: var(--muted);
 }
 
 .practice-panel {
@@ -283,6 +307,17 @@ button.secondary {
 .feedback.error {
   color: var(--danger);
   background: rgba(162, 60, 45, 0.1);
+}
+
+.solution-card {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  background: rgba(240, 189, 167, 0.22);
+}
+
+.solution-header .label {
+  margin: 0;
 }
 
 .actions {
